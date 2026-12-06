@@ -4,7 +4,7 @@ from typing import Counter
 
 from advent_of_code_2026.utils.utils import get_logger, parse
 
-INPUT_FILE = Path(__file__).resolve().parent / "input" / "input.txt"
+INPUT_FILE = Path(__file__).resolve().parent / "input.txt"
 logger = get_logger()
 
 
