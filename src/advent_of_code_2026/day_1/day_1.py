@@ -4,7 +4,7 @@ from typing import Counter
 
 from advent_of_code_2026.utils.utils import parse
 
-INPUT_FILE = Path(__file__).resolve().parent.parent / "input" / "input.txt"
+INPUT_FILE = Path(__file__).resolve().parent / "input" / "input.txt"
 
 
 with open(INPUT_FILE) as file:
@@ -12,9 +12,9 @@ with open(INPUT_FILE) as file:
 
 item_counts = Counter(int(line) for line in input_data)
 
-print(item_counts)
+# print(item_counts)
 
 top_three = item_counts.most_common(3)
 
-print(top_three)
-print(prod(item_id for item_id, _ in top_three))
+# print(top_three)
+print(f"Day 1 Part 1: {prod(item_id for item_id, _ in top_three)}")
