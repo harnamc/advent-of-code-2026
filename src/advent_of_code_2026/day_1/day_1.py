@@ -2,14 +2,12 @@ from math import prod
 from pathlib import Path
 from typing import Counter
 
-from advent_of_code_2026.utils.utils import get_logger, parse
+from advent_of_code_2026.utils.utils import get_input_data, get_logger
 
-INPUT_FILE = Path(__file__).resolve().parent / "input.txt"
 logger = get_logger()
 
 
-with open(INPUT_FILE) as file:
-    input_data = parse(file.read())
+input_data = get_input_data(Path(__file__).resolve().parent / "input.txt")
 
 logger.info("***** Day 1 *****")
 

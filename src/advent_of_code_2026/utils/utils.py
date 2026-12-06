@@ -21,3 +21,10 @@ def get_logger(name=__name__, log_level=logging.DEBUG):
         logger.addHandler(console_handler)
 
     return logger
+
+
+def get_input_data(input_file):
+    with open(input_file) as file:
+        input_data = parse(file.read())
+
+    return input_data
